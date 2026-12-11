@@ -1,35 +1,35 @@
 class Dcr < Formula
   desc "Cargo-like utility to manage C/C++ projects"
   homepage "https://dcr.dexoron.su"
-  version "0.9.6"
+  version "0.9.7"
 
   on_macos do
     on_intel do
-      url "https://github.com/dexoron/dcr/releases/download/v0.9.6/dcr-x86_64-apple-darwin-0.9.6"
-      sha256 "d74778b92c606ff79ef6a4a842db5a620add04eb85f9570e653b37a44a9e06c9"
+      url "https://github.com/dexoron-dev/dcr/releases/download/v0.9.7/dcr-x86_64-apple-darwin-0.9.7"
+      sha256 "905d052701be1a476cf72730bd8396b20b826583aad44c79f388ea292a0f97d4"
     end
 
     on_arm do
-      url "https://github.com/dexoron/dcr/releases/download/v0.9.6/dcr-aarch64-apple-darwin-0.9.6"
-      sha256 "1930ca89609da65a0ec4c25ad424487b4465d6cccead1664ecd9220ce037e9fc"
+      url "https://github.com/dexoron-dev/dcr/releases/download/v0.9.7/dcr-aarch64-apple-darwin-0.9.7"
+      sha256 "9e554eff61400d109dadcb55e53f2c91cda7936b6c171cccdd4adff688e4f456"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/dexoron/dcr/releases/download/v0.9.6/dcr-x86_64-unknown-linux-gnu-0.9.6"
-      sha256 "c40d4af5ec855a56c3d251042fefbbd07ad372f8385a8e2dcc0355a5089d629c"
+      url "https://github.com/dexoron-dev/dcr/releases/download/v0.9.7/dcr-x86_64-unknown-linux-gnu-0.9.7"
+      sha256 "5aeb66c673fc9d219d7c0ab63aef5f13bcb46243dbfcf62a76014864330cf63a"
     end
 
     on_arm do
-      url "https://github.com/dexoron/dcr/releases/download/v0.9.6/dcr-aarch64-unknown-linux-gnu-0.9.6"
-      sha256 "0ec33de7ee148524c54a52be00ce35e787409e4a622579660d096e1d5958cdb4"
+      url "https://github.com/dexoron-dev/dcr/releases/download/v0.9.7/dcr-aarch64-unknown-linux-gnu-0.9.7"
+      sha256 "f61337ae27d3181c499d90556c36a0b798473553855549de3ef06d94e012c460"
     end
   end
 
   resource "man-pages" do
-    url "https://github.com/dexoron/dcr/releases/download/v0.9.6/dcr-man-pages-0.9.6.tar.gz"
-    sha256 "30309879264ba6724cc8c31a16ea69946e77b959258f4f42de93e00a0fea62c5"
+    url "https://github.com/dexoron-dev/dcr/releases/download/v0.9.7/dcr-man-pages-0.9.7.tar.gz"
+    sha256 "8e6cc514e766226abf518b40ee1d69b9647efdfa0a427fcd7987ac1a41efac26"
   end
 
   def install
