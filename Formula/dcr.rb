@@ -1,35 +1,35 @@
 class Dcr < Formula
   desc "Cargo-like utility to manage C/C++ projects"
   homepage "https://dcr.dexoron.su"
-  version "0.10.0"
+  version "0.10.1"
 
   on_macos do
     on_intel do
-      url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.0/dcr-x86_64-apple-darwin-0.10.0"
-      sha256 "bf013a4760e19bb13b144f364e1587e1f30afd0d1feda3f14230250a7b44d153"
+      url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.1/dcr-x86_64-apple-darwin-0.10.1"
+      sha256 "9426772b0c4b87554376036f5e71acc1142f6a0d5e716758c849008845d34a95"
     end
 
     on_arm do
-      url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.0/dcr-aarch64-apple-darwin-0.10.0"
-      sha256 "81bcef3708c69ce83d9ea03e35617c70b3c6f7681f7c07f669c614c90d045970"
+      url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.1/dcr-aarch64-apple-darwin-0.10.1"
+      sha256 "5d3d5fd419f076b443202dfbfb1070eda9c636d19f551d3d0661e8a174eb2c3c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.0/dcr-x86_64-unknown-linux-gnu-0.10.0"
-      sha256 "ea3a55fcfb53fade36e13f1edf930365f322551effc3e0c1ab5a3f256b8e59ea"
+      url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.1/dcr-x86_64-unknown-linux-gnu-0.10.1"
+      sha256 "b3ae52b608dbc4e878bfbbabb0e69c21e350601118b431ebdda4bbfc360d1c66"
     end
 
     on_arm do
-      url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.0/dcr-aarch64-unknown-linux-gnu-0.10.0"
-      sha256 "d786d61f95a272da84cd1c7d4a4f3492f01453248893178bc8aade9f875fb946"
+      url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.1/dcr-aarch64-unknown-linux-gnu-0.10.1"
+      sha256 "c441a70946e16d859a227671ba65c6ddfaf41ac4ce9c568523d7ed45b0dc0fb2"
     end
   end
 
   resource "man-pages" do
-    url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.0/dcr-man-pages-0.10.0.tar.gz"
-    sha256 "a7cf352cc23e7f85a0adf4776d02ccf84fb3ee7780ead3d98df6981678b5b305"
+    url "https://github.com/dexoron-dev/dcr/releases/download/v0.10.1/dcr-man-pages-0.10.1.tar.gz"
+    sha256 "afbc056df47f26f883a695bfe1c85a0a1979961f20a75f5d1a87d8dc8300f6b6"
   end
 
   def install
